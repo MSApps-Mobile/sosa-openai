@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sosa-openai"
+version = "0.1.0"
+description = "SOSA™ governance layer for OpenAI Agents SDK and AgentKit"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Michal Shatz", email = "michal@msapps.mobi" }]
+dependencies = ["openai-agents>=0.1.0"]
+
+[project.urls]
+Homepage = "https://github.com/MSApps-Mobile/sosa-openai"
+Spec = "https://github.com/MSApps-Mobile/sosa-spec"
